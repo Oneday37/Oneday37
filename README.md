@@ -35,7 +35,7 @@ Here are some ideas to get you started:
 - Flutter (Dart)
 - Firebase (Auth, Firestore, Realtime Database, Storage)
 
-### 🛠 Tools & Others
+### 🛠 Others
 - Git & GitHub (Version Control)
 - Visual Studio Code
 - Figma (Designing)
