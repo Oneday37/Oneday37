@@ -1,67 +1,46 @@
-# 👋 Hi, I'm Muhammad Zaidan Ar-Rasyiid
+<h1 align="center">Hi, I'm Muhammad Zaidan Ar-Rasyiid 👋</h1>
+<h3 align="center">Flutter Mobile Developer · Informatics Graduate, Gunadarma University</h3>
 
-🎓 Informatics Graduate
-<p>
-💻 Mobile Developer (Flutter)
-  
-***
-
-# 💬 About Me
-I am a recent graduate of the Department of Informatics, Gunadarma University, with a strong background in Mobile Application Development. 
-
-I have 2 years of experience in designing mobile applications and developing Android-based mobile applications using the Flutter framework. In addition, I am also skilled in implementing RESTful APIs into built applications.
-
-
-<!--
-**Oneday37/Oneday37** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-***
-
-## 💻 Tech Stack:
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=flat&logo=dart&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat&logo=Flutter&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=flat&logo=firebase&logoColor=ffcd34) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=flat&logo=notion&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-
-### 📱 Mobile Development
-- Flutter (Dart)
-- Firebase (Auth, Firestore, Realtime Database, Storage)
-
-### 🛠 Others
-- Git & GitHub (Version Control)
-- Visual Studio Code
-- Figma (Designing)
-- Postman (Testing API)
-
-***
-## 🌐 Socials:
-- <span style="display: inline-flex; align-items: center; gap: 6px;">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" width="18" />
-  <span><b>Instagram: </b></span>
-  <a href="https://instagram.com/zaidanrasyid" target="_blank" style="color:#1DA1F2; text-decoration:none;">@zaidanrasyid</a>
-</span>
-
-- <span style="display: inline-flex; align-items: center; gap: 6px;">
-  <img src="https://www.svgrepo.com/show/448234/linkedin.svg" width="18" />
-  <span><b>LinkedIn:</b></span>
-  <a href="https://linkedin.com/in/zaidanrasyiid" target="_blank" style="color:#1DA1F2; text-decoration:none;">Muhammad Zaidan Ar-Rasyiid</a>
-</span>
-
-***
-
-## 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Oneday37&theme=transparent&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Oneday37&theme=transparent&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Oneday37&theme=transparent&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<p align="center">
+  <a href="https://linkedin.com/in/zaidanrasyiid"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/Open%20to%20work-Mobile%20Developer-2ea44f?style=for-the-badge" />
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Oneday37&icon=0&color=0)](https://visitcount.itsvg.in)
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+## About me
+
+I build Android apps with Flutter, from the Figma design to a working app connected to Firebase or a REST API. I've been doing this for about 2 years, through university projects, the MIKTI program, and my thesis.
+
+My thesis app, **Diagnocare**, predicts a user's illness from their symptoms and recommends medication using a similarity-based model I trained myself. I designed the UI, built the model, and wrote the app.
+
+## Featured projects
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [**Diagnocare**](https://github.com/Oneday37/skripsi_diagnocare_app) | Health app: disease prediction from symptoms, AI medication recommendations, chatbot, nearby healthcare locator, health articles. Built with input from medical partners. | Flutter, REST API, ML |
+| [**Drug Recommendation System**](https://github.com/Oneday37/skripsi_drug_recommendation_system) | The ML model behind Diagnocare's medication recommendations, based on similarity scoring. | Python, Jupyter |
+| [**Masjid Taman Puspa App**](https://github.com/Oneday37/pi_masjid_taman_puspa_app) | Lets mosque admins manage finances and post activity updates for residents. Also has prayer times and the Qur'an. Solo project. | Flutter, Firebase |
+| [**Responsive Mosque App**](https://github.com/Oneday37/responsive_mosqueApp) | Mosque app layout that adapts to different screen sizes. | Flutter |
+| [**Watermark Image Web**](https://github.com/Oneday37/watermark_image_web) | Small web tool to add watermarks to images. | Python |
+
+## Tech stack
+
+**Mobile:** ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+<br/>
+**Firebase:** Auth, Firestore, Realtime Database, Storage
+<br/>
+**Data / ML:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white) ![Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat&logo=googlecolab&logoColor=black)
+<br/>
+**Tools:** ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-000000?style=flat&logo=notion&logoColor=white)
+
+## GitHub stats
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Oneday37&show_icons=true&theme=transparent&include_all_commits=true&count_private=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Oneday37&theme=transparent&layout=compact" />
+</p>
+
+## Let's talk
+
+Looking for a junior Flutter / mobile developer role. Best way to reach me is [LinkedIn](https://linkedin.com/in/zaidanrasyiid).
